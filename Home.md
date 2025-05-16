@@ -1,6 +1,5 @@
 
 # Welcome to HopeConnect Project Wiki!
-
 ## Overview
 HopeConnect is a RESTful API platform designed to support orphaned children in Gaza. 
 The system provides a secure and transparent way for donors, sponsors, and volunteers 
@@ -45,7 +44,8 @@ HopeConnect follows a **Layered Architecture** for clear separation of concerns:
 ---
 
 ##  API Documentation
-### [Base URL]: (https://documenter.getpostman.com/view/42761338/2sB2qWG4BW#intro)
+The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation](https://documenter.getpostman.com/view/42761338/2sB2qWG4BW#intro) once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+
 
 ---
 ## Project Structure
