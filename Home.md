@@ -1,9 +1,28 @@
 
 # Welcome to HopeConnect Project Wiki!
-## Overview
+##  Overview
 HopeConnect is a RESTful API platform designed to support orphaned children in Gaza. 
-The system provides a secure and transparent way for donors, sponsors, and volunteers 
-to support children and orphanages in need.
+The system uses Spring Boot to provide secure and efficient management for donations, volunteers, and orphanage services.
+
+---
+##  System Requirements
+- **Java 17 or higher (OpenJDK 17)**.
+- **MySQL 8.0 or higher (Database)**.
+- **Postman (Version: 10.13.0)** for API testing.
+- **IntelliJ IDEA (Version: 2022.3.2)** for development (recommended).
+- **Maven (Version: 3.8.6)** for project management.
+
+##  Technologies and Versions
+- **Java**: 17 (OpenJDK 17)
+- **Spring Boot**: 2.7.3 (Core framework)
+- **Spring MVC**: 5.3.20 (REST Controllers)
+- **Spring Security**: 5.7.3 (Authentication with JWT)
+- **JWT (JSON Web Token)**: 0.11.5 (Secure authentication)
+- **Spring Data JPA**: 2.7.3 (Database access)
+- **MySQL**: 8.0.29 (Database)
+- **Maven**: 3.8.6 (Build tool)
+- **Postman**: 10.13.0 (API testing)
+- **IntelliJ IDEA**: 2022.3.2 (IDE)
 
 ##  Project Architecture - Layered Architecture
 HopeConnect follows a **Layered Architecture** for clear separation of concerns:
