@@ -28,7 +28,7 @@ HopeConnect follows a **Layered Architecture** for clear separation of concerns:
 
 ---
 
-## 📊 Why Spring Boot?
+## Why Spring Boot?
 - **Rapid Development**: Minimized setup time with auto-configuration.
 - **Security**: Built-in support for JWT and role-based access control.
 - **Scalability**: Easily scalable for large applications.
@@ -37,8 +37,8 @@ HopeConnect follows a **Layered Architecture** for clear separation of concerns:
 
 ---
 ##  UML Diagram
-![UML Diagram]
-[database1.pdf](https://github.com/user-attachments/files/20240962/database1.pdf)
+     
+ -  [database1.pdf](https://github.com/user-attachments/files/20240962/database1.pdf)
 
 - The UML diagram visually represents the relationships between the different components in the system.
 
@@ -47,21 +47,35 @@ HopeConnect follows a **Layered Architecture** for clear separation of concerns:
 ##  API Documentation
 ### [Base URL]: (https://documenter.getpostman.com/view/42761338/2sB2qWG4BW#intro)
 
-## 📁 Project Structure
-The following image represents the file structure of the HopeConnect project:
+---
+## Project Structure
+![HopeConnect_Project_Structure](https://github.com/user-attachments/assets/90ff20da-42af-4045-8a9c-cfd0fc127798)
 
+> ## Root Directory:
+> - `pom.xml`: Project dependencies and configurations (Maven).
+> - `.gitignore`: Specifies ignored files for Git.
+> - `README.md`: Project overview and instructions.
+> - `.idea`, `.mvn`, `mvnw`, `mvnw.cmd`: IDE and Maven wrapper configurations.
+> ## src/main/java/com/example/HopeConnect:
+> - `Config`: Configuration classes (security, JWT, settings).
+> - `Controllers`: REST controllers handling HTTP requests (User, Orphanage, Donation).
+> - `DTO`: Data Transfer Objects for secure data exchange.
+> - `Enums`: Enumeration classes for constants (UserRoles).
+> - `Errors`: Custom exception handling classes.
+> - `Models`: Entity classes representing database tables (User, Orphan, Donation).
+> - `Repositories`: Data access interfaces (CRUD operations with Spring Data JPA).
+> - `Services`: Business logic classes (UserService, DonationService).
+> - `HopeConnectApplication`: Main entry point for the application.
+> ##  src/main/resources:
+> - `application.properties`: Configuration file (database, server, security).
+> ##  target Directory:
+> - Maven build directory (compiled code, build artifacts).
+> ##  Structure Benefits:
+> - Modular, maintainable, and scalable.
+> - Clear separation of concerns (Controllers, Services, Repositories).
 
+---
 ##  Demo
 You can try the HopeConnect API using Postman with the following collection:
 - [Postman Collection Link](https://your-postman-collection-link.com)
-
-### How to Test:
-1. **Register a New User**:
-   - Access the registration endpoint and create a new user (Donor, Sponsor, Volunteer, or Admin).
-
-2. **Login to Obtain JWT Token**:
-   - Use the login endpoint to authenticate and receive a JWT token.
-
-3. **Access Protected Endpoints**:
-   - Use the JWT token to access secure endpoints (orphan management, donations, volunteer activities).
-
+---
