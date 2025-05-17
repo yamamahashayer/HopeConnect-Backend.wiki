@@ -1,1 +1,0 @@
-The Donations and Donor APIs manage entities in Hope Connect project , from CRUD operations to specialized searches and filtering. Each service and repository is designed to meet performance and scalability needs.
