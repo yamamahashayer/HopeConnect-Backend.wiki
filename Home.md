@@ -80,7 +80,8 @@ The API is fully documented using Postman. You can access the API documentation 
 
 
 ##  Project Structure
-![HopeConnect_Project_Structure](https://github.com/user-attachments/assets/90ff20da-42af-4045-8a9c-cfd0fc127798)
+![Screenshot (2132)](https://github.com/user-attachments/assets/1ef10764-ae59-4ec8-b074-1571e8d6630c)
+
 
 - **Root Directory:**
   - `pom.xml`: Project dependencies and configurations (Maven).
