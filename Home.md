@@ -71,7 +71,8 @@ Automatically manages dependencies using Spring Boot Starters, ensuring compatib
 - IntelliJ IDEA: 2022.3.2 (IDE)
 ## UML Diagram
 - The UML diagram visually represents the relationships between the different components in the system.
-- [View UML Diagram (Database Structure)](https://github.com/user-attachments/files/20240962/database1.pdf)
+![databasefinel](https://github.com/user-attachments/assets/f9a9d04b-bf6d-482d-ad07-876dd9e04f32)
+
 
 ## API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to the following link:
