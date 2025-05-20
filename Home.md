@@ -112,5 +112,4 @@ The API is fully documented using Postman. You can access the API documentation 
 
 ---
 ## Demo
-You can try the HopeConnect API using Postman with the following collection:
-- [Postman Collection Link](https://drive.google.com/file/d/1b9z1SzmApUdtk1tu1aBtmSPo8eNMBAMk/view)
+- [Demo Link](https://drive.google.com/file/d/1b9z1SzmApUdtk1tu1aBtmSPo8eNMBAMk/view)
